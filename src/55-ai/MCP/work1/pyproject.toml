@@ -1,0 +1,19 @@
+[project]
+name = "work1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ArjunManoj5500", email = "arjun@nxltechnologies.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mcp[cli]>=2.4.1",
+]
+
+[project.scripts]
+work1 = "work1.main:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

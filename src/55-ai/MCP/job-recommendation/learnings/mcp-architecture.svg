@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <!-- Solid light slate background (compatible with every SVG renderer) -->
+  <rect x="0" y="0" width="1600" height="900" fill="#F8FAFC"/>
+
+  <!-- Top accent bar (3 clean brand segments) -->
+  <rect x="0" y="0" width="534" height="8" fill="#4F46E5"/>
+  <rect x="534" y="0" width="533" height="8" fill="#0D9488"/>
+  <rect x="1067" y="0" width="533" height="8" fill="#7C3AED"/>
+
+  <!-- ================= HEADER ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <!-- Eyebrow badge -->
+    <rect x="72" y="40" width="468" height="32" rx="16" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+    <text x="306" y="61" text-anchor="middle" font-size="12" font-weight="bold" fill="#4338CA">MODEL CONTEXT PROTOCOL  ·  BEGINNER ARCHITECTURE</text>
+
+    <!-- Main title -->
+    <text x="72" y="114" font-size="44" font-weight="bold" fill="#0F172A">Job Finder MCP Architecture</text>
+
+    <!-- Subtitle -->
+    <text x="72" y="148" font-size="19" fill="#475569">Turn a resume PDF into smart job search filters, matched listings &amp; full details</text>
+
+    <!-- Right tech stack box -->
+    <rect x="1220" y="48" width="308" height="88" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="1244" y="78" font-size="12" font-weight="bold" fill="#64748B">TECH STACK</text>
+    <text x="1244" y="104" font-size="15" font-weight="bold" fill="#0F172A">Python  ·  FastMCP  ·  PyMuPDF</text>
+    <text x="1244" y="124" font-size="13" fill="#475569">OpenAI LLM  ·  Apify  ·  pytest</text>
+  </g>
+
+  <!-- Subtle divider line under header -->
+  <line x1="72" y1="168" x2="1528" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- ================= SECTION LABELS ================= -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">
+    <rect x="72" y="186" width="154" height="28" rx="7" fill="#4F46E5"/>
+    <text x="149" y="205" text-anchor="middle" fill="#FFFFFF">1. MCP CLIENT</text>
+
+    <rect x="468" y="186" width="236" height="28" rx="7" fill="#0D9488"/>
+    <text x="586" y="205" text-anchor="middle" fill="#FFFFFF">2. MCP SERVER  (FastMCP)</text>
+
+    <rect x="1024" y="186" width="258" height="28" rx="7" fill="#334155"/>
+    <text x="1153" y="205" text-anchor="middle" fill="#FFFFFF">3. SERVICES LAYER  (services/)</text>
+  </g>
+
+  <!-- ================= COLUMN 1: MCP CLIENT ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="72" y="228" width="300" height="414" rx="18" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+    <!-- Card header -->
+    <rect x="74" y="230" width="296" height="66" rx="16" fill="#EEF2FF"/>
+    <rect x="74" y="274" width="296" height="22" fill="#EEF2FF"/>
+    <line x1="72" y1="296" x2="372" y2="296" stroke="#C7D2FE" stroke-width="1.2"/>
+
+    <circle cx="108" cy="263" r="17" fill="#4F46E5"/>
+    <text x="108" y="268" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">AI</text>
+    <text x="136" y="260" font-size="20" font-weight="bold" fill="#1E1B4B">AI Host / Client</text>
+    <text x="136" y="280" font-size="12" fill="#4338CA">Reads tool names &amp; docstrings</text>
+
+    <!-- Client chips -->
+    <rect x="100" y="324" width="244" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="122" cy="350" r="5.5" fill="#4F46E5"/>
+    <text x="138" y="355" font-size="16" font-weight="bold" fill="#0F172A">VS Code (Copilot)</text>
+
+    <rect x="100" y="390" width="244" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="122" cy="416" r="5.5" fill="#4F46E5"/>
+    <text x="138" y="421" font-size="16" font-weight="bold" fill="#0F172A">Cursor</text>
+
+    <rect x="100" y="456" width="244" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <circle cx="122" cy="482" r="5.5" fill="#4F46E5"/>
+    <text x="138" y="487" font-size="16" font-weight="bold" fill="#0F172A">Claude Desktop</text>
+
+    <!-- Inspector dashed box -->
+    <rect x="100" y="534" width="244" height="78" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="222" y="563" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">MCP Inspector (Dev UI)</text>
+    <text x="222" y="584" text-anchor="middle" font-size="12" fill="#475569">uv run mcp dev</text>
+    <text x="222" y="601" text-anchor="middle" font-size="11" fill="#64748B">src/job_finder_mcp/main.py</text>
+  </g>
+
+  <!-- ================= ARROW 1: CLIENT -> SERVER ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <line x1="376" y1="435" x2="452" y2="435" stroke="#4F46E5" stroke-width="4"/>
+    <polygon points="464,435 449,426 449,444" fill="#4F46E5"/>
+    <rect x="386" y="394" width="66" height="27" rx="13" fill="#4F46E5"/>
+    <text x="419" y="412" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">stdio</text>
+    <text x="419" y="460" text-anchor="middle" font-size="11" font-weight="bold" fill="#475569">JSON-RPC</text>
+  </g>
+
+  <!-- ================= COLUMN 2: MCP SERVER ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="468" y="228" width="452" height="414" rx="18" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="2"/>
+    <!-- Card header -->
+    <rect x="470" y="230" width="448" height="66" rx="16" fill="#F0FDFA"/>
+    <rect x="470" y="274" width="448" height="22" fill="#F0FDFA"/>
+    <line x1="468" y1="296" x2="920" y2="296" stroke="#99F6E4" stroke-width="1.2"/>
+
+    <text x="496" y="260" font-size="20" font-weight="bold" fill="#134E4A">main.py  ·  job-finder</text>
+    <text x="496" y="280" font-size="12" fill="#0F766E">Registers 5 Python functions as MCP tools</text>
+    <rect x="822" y="248" width="72" height="26" rx="6" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1"/>
+    <text x="858" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#0F766E">tools/</text>
+
+    <!-- Tool 1 -->
+    <rect x="494" y="316" width="400" height="52" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+    <circle cx="516" cy="342" r="6" fill="#EA580C"/>
+    <text x="532" y="347" font-size="15" font-weight="bold" fill="#0F172A">analyze_resume(pdf_path)</text>
+    <rect x="786" y="329" width="94" height="26" rx="6" fill="#FFEDD5"/>
+    <text x="833" y="346" text-anchor="middle" font-size="11" font-weight="bold" fill="#C2410C">PDF + LLM</text>
+
+    <!-- Tool 2 -->
+    <rect x="494" y="378" width="400" height="52" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+    <circle cx="516" cy="404" r="6" fill="#059669"/>
+    <text x="532" y="409" font-size="15" font-weight="bold" fill="#0F172A">search_jobs(query, location, limit)</text>
+    <rect x="802" y="391" width="78" height="26" rx="6" fill="#D1FAE5"/>
+    <text x="841" y="408" text-anchor="middle" font-size="11" font-weight="bold" fill="#047857">Search</text>
+
+    <!-- Tool 3 -->
+    <rect x="494" y="440" width="400" height="52" rx="10" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.5"/>
+    <circle cx="516" cy="466" r="6" fill="#0284C7"/>
+    <text x="532" y="471" font-size="15" font-weight="bold" fill="#0F172A">filter_jobs(jobs, location, remote)</text>
+    <rect x="808" y="453" width="72" height="26" rx="6" fill="#E0F2FE"/>
+    <text x="844" y="470" text-anchor="middle" font-size="11" font-weight="bold" fill="#0369A1">Filter</text>
+
+    <!-- Tool 4 -->
+    <rect x="494" y="502" width="400" height="52" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+    <circle cx="516" cy="528" r="6" fill="#059669"/>
+    <text x="532" y="533" font-size="15" font-weight="bold" fill="#0F172A">get_job_details(job_id)</text>
+    <rect x="808" y="515" width="72" height="26" rx="6" fill="#D1FAE5"/>
+    <text x="844" y="532" text-anchor="middle" font-size="11" font-weight="bold" fill="#047857">Cache</text>
+
+    <!-- Tool 5 (All-in-one highlighted) -->
+    <rect x="494" y="564" width="400" height="56" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2"/>
+    <circle cx="516" cy="592" r="6" fill="#7C3AED"/>
+    <text x="532" y="597" font-size="15" font-weight="bold" fill="#4C1D95">recommend_jobs_from_pdf(...)</text>
+    <rect x="786" y="579" width="94" height="26" rx="6" fill="#7C3AED"/>
+    <text x="833" y="596" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">ALL-IN-ONE</text>
+  </g>
+
+  <!-- ================= ARROWS 2: SERVER -> SERVICES ================= -->
+  <g fill="none" stroke-width="3">
+    <!-- To pdf_parser.py -->
+    <path d="M 922 342 C 970 342, 968 287, 1009 287" stroke="#EA580C"/>
+    <!-- To llm_analyzer.py -->
+    <line x1="922" y1="435" x2="1009" y2="435" stroke="#7C3AED"/>
+    <!-- To job_api.py -->
+    <path d="M 922 528 C 970 528, 968 583, 1009 583" stroke="#059669"/>
+  </g>
+  <!-- Explicit triangle arrowheads (always render crisply in MuPDF) -->
+  <polygon points="1020,287 1006,279 1006,295" fill="#EA580C"/>
+  <polygon points="1020,435 1006,427 1006,443" fill="#7C3AED"/>
+  <polygon points="1020,583 1006,575 1006,591" fill="#059669"/>
+
+  <!-- ================= COLUMN 3: SERVICES LAYER ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <!-- Card A: pdf_parser.py -->
+    <rect x="1024" y="228" width="504" height="118" rx="16" fill="#FFFFFF" stroke="#FDBA74" stroke-width="2"/>
+    <rect x="1038" y="244" width="6" height="86" rx="3" fill="#EA580C"/>
+    <text x="1062" y="266" font-size="20" font-weight="bold" fill="#0F172A">pdf_parser.py</text>
+    <rect x="1426" y="244" width="78" height="26" rx="13" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+    <text x="1465" y="261" text-anchor="middle" font-size="11" font-weight="bold" fill="#C2410C">NO AI</text>
+    <text x="1062" y="296" font-size="14" fill="#334155">Library: PyMuPDF  ·  Extracts plain text from PDF pages</text>
+    <text x="1062" y="320" font-size="13" fill="#64748B">Free, fast &amp; offline  ·  Preserves line breaks &amp; headings</text>
+
+    <!-- Card B: llm_analyzer.py -->
+    <rect x="1024" y="376" width="504" height="118" rx="16" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="2"/>
+    <rect x="1038" y="392" width="6" height="86" rx="3" fill="#7C3AED"/>
+    <text x="1062" y="414" font-size="20" font-weight="bold" fill="#0F172A">llm_analyzer.py</text>
+    <rect x="1412" y="392" width="92" height="26" rx="13" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+    <text x="1458" y="409" text-anchor="middle" font-size="11" font-weight="bold" fill="#6D28D9">OpenAI LLM</text>
+    <text x="1062" y="444" font-size="14" fill="#334155">Model: gpt-4o-mini  ·  JSON output mode (temp = 0)</text>
+    <text x="1062" y="468" font-size="13" fill="#64748B">Returns ResumeProfile: roles, skills, location, remote</text>
+
+    <!-- Card C: job_api.py -->
+    <rect x="1024" y="524" width="504" height="118" rx="16" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="2"/>
+    <rect x="1038" y="540" width="6" height="86" rx="3" fill="#059669"/>
+    <text x="1062" y="562" font-size="20" font-weight="bold" fill="#0F172A">job_api.py</text>
+    <rect x="1426" y="540" width="78" height="26" rx="13" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+    <text x="1465" y="557" text-anchor="middle" font-size="11" font-weight="bold" fill="#047857">Apify</text>
+    <text x="1062" y="592" font-size="14" fill="#334155">Fetches job listings &amp; normalizes into standard Job model</text>
+    <text x="1062" y="616" font-size="13" fill="#64748B">Saves results in _JOB_CACHE for fast get_job_details()</text>
+  </g>
+
+  <!-- ================= BOTTOM DATA FLOW BAR ================= -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="72" y="676" width="1456" height="136" rx="18" fill="#0F172A"/>
+    <text x="104" y="709" font-size="12" font-weight="bold" fill="#94A3B8">END-TO-END DATA FLOW  (recommend_jobs_from_pdf)</text>
+
+    <!-- Step 1 -->
+    <rect x="104" y="726" width="206" height="62" rx="10" fill="#1E293B" stroke="#EA580C" stroke-width="2"/>
+    <text x="207" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">1. Resume PDF</text>
+    <text x="207" y="774" text-anchor="middle" font-size="12" fill="#FDBA74">Local .pdf file path</text>
+
+    <line x1="312" y1="757" x2="328" y2="757" stroke="#94A3B8" stroke-width="2.5"/>
+    <polygon points="338,757 327,750 327,764" fill="#94A3B8"/>
+
+    <!-- Step 2 -->
+    <rect x="342" y="726" width="206" height="62" rx="10" fill="#1E293B" stroke="#F97316" stroke-width="2"/>
+    <text x="445" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">2. Plain Text</text>
+    <text x="445" y="774" text-anchor="middle" font-size="12" fill="#FED7AA">PyMuPDF parser</text>
+
+    <line x1="550" y1="757" x2="566" y2="757" stroke="#94A3B8" stroke-width="2.5"/>
+    <polygon points="576,757 565,750 565,764" fill="#94A3B8"/>
+
+    <!-- Step 3 -->
+    <rect x="580" y="726" width="206" height="62" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="683" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">3. ResumeProfile</text>
+    <text x="683" y="774" text-anchor="middle" font-size="12" fill="#DDD6FE">OpenAI LLM (JSON)</text>
+
+    <line x1="788" y1="757" x2="804" y2="757" stroke="#94A3B8" stroke-width="2.5"/>
+    <polygon points="814,757 803,750 803,764" fill="#94A3B8"/>
+
+    <!-- Step 4 -->
+    <rect x="818" y="726" width="206" height="62" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="2"/>
+    <text x="921" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">4. Search Filters</text>
+    <text x="921" y="774" text-anchor="middle" font-size="12" fill="#C7D2FE">query · skills · remote</text>
+
+    <line x1="1026" y1="757" x2="1042" y2="757" stroke="#94A3B8" stroke-width="2.5"/>
+    <polygon points="1052,757 1041,750 1041,764" fill="#94A3B8"/>
+
+    <!-- Step 5 -->
+    <rect x="1056" y="726" width="206" height="62" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+    <text x="1159" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">5. Job Listings</text>
+    <text x="1159" y="774" text-anchor="middle" font-size="12" fill="#A7F3D0">Apify + _JOB_CACHE</text>
+
+    <line x1="1264" y1="757" x2="1280" y2="757" stroke="#94A3B8" stroke-width="2.5"/>
+    <polygon points="1290,757 1279,750 1279,764" fill="#94A3B8"/>
+
+    <!-- Step 6 -->
+    <rect x="1294" y="726" width="202" height="62" rx="10" fill="#0D9488" stroke="#5EEAD4" stroke-width="2"/>
+    <text x="1395" y="752" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">6. Final Matches</text>
+    <text x="1395" y="774" text-anchor="middle" font-size="12" fill="#CCFBF1">Filtered &amp; details</text>
+  </g>
+
+  <!-- ================= FOOTER ================= -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569">
+    <text x="72" y="856">config/settings.py (.env):  OPENAI_API_KEY  ·  OPENAI_MODEL  ·  APIFY_TOKEN  ·  APIFY_ACTOR_ID</text>
+    <text x="1528" y="856" text-anchor="end">models/: ResumeProfile &amp; Job   |   tests/: 10 passing (offline)</text>
+  </g>
+</svg>

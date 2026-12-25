@@ -1,0 +1,40 @@
+PROJECT HANDOFF — Red Hedge (by RedPerimeter)
+==============================================
+
+WHO I AM & HOW TO WORK WITH ME
+- Frontend developer leveling up into Python, Backend, MCP, AI, and ML.
+- Do NOT waste time on tutorial fluff — I want to learn by shipping a real deliverable.
+- I run a company called "RedPerimeter" (our products all start with "Red", e.g., Red Watch, Red Endpoint Security). This project is "Red Hedge" — a win-win: deep learning + a real, demoable, client-ready product/portfolio piece.
+- Code style rule: keep code super clean, simple, and easy to understand/retype. No bloated boilerplate, no unnecessary abstractions or "junk code".
+
+PROJECT TO BUILD
+- Product Name: Red Hedge (by RedPerimeter)
+- Repo Folder: red-hedge
+- Concept: Real-Time Portfolio Risk & Stress-Testing Engine (inspired by JPMorgan Risk / Treasury).
+- Core rule: STRICT separation of math and AI. The LLM NEVER calculates numbers. It translates plain English (e.g. "rates +150 bps, oil +30%") into a validated JSON scenario, calls deterministic MCP risk tools, and explains the exact output with a reproducible run_id + input hash.
+
+MONOREPO STRUCTURE (all in one project)
+red-hedge/
+  frontend/      -> React + TypeScript dashboard (portfolio upload, stress sliders, loss chart, WebSocket live view, PDF risk memo)
+  backend/       -> FastAPI API + PostgreSQL/TimescaleDB + Redis + Redpanda (Kafka) streaming + auth/audit logs
+  risk_engine/   -> Quant & ML (NumPy/Polars VaR, CVaR, Monte Carlo, Cholesky correlation, HMM regime detection, VaR backtesting)
+  mcp_server/    -> Auditable Streamable HTTP MCP server (LLM scenario parser, RBAC, run_id lineage, eval harness)
+  infra/         -> Docker Compose, Prometheus/Grafana
+  docs/          -> Architecture diagram + MODEL_CARD.md (SR 11-7 style governance)
+  tests/         -> pytest + ML validation/backtests + LLM eval suite
+
+PUBLIC DATA SOURCES
+- Yahoo Finance (asset prices), FRED (macro indicators), synthetic/CSV portfolios.
+
+MILESTONES & TIMELINE (~3-4 hrs/day)
+- M1 (4-5 days): Core Risk Engine (NumPy VaR, CVaR, Monte Carlo, crisis stress tests) + FastAPI + pytest
+- M2 (3-4 days): Auditable Streamable HTTP MCP + LLM scenario parser + run_id audit log + API key auth + evals
+- M3 (5-6 days): Red Hedge branded React + TypeScript UI + charts + PDF memo export  [DEMOABLE v1 MVP: ~12-15 days]
+- M4 (6-8 days): Redpanda (Kafka) tick simulator + TimescaleDB + Redis + WebSockets + stale-feed circuit breaker + Grafana
+- M5 (4-5 days): ML regime detection (HMM/clustering) + VaR backtesting + MODEL_CARD.md + Docker Compose + deploy  [FULL v2: ~22-28 days]
+
+FIRST STEP TO START
+1. Confirm two quick things with me:
+   - What RedPerimeter focuses on (AI/software consulting, cybersecurity/red-teaming, or SaaS) so we frame the product right.
+   - Where to create the new `red-hedge/` folder.
+2. Then immediately design the lean v1 spec and start building M1 (Core Risk Engine).
